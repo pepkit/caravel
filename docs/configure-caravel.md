@@ -2,7 +2,7 @@
 
 ## The caravel configuration file
 
-`Caravel` just needs a list of your [PEP-formatted](http://pepkit.github.io) projects, which you specify with a [YAML file](http://yaml.org) with a hyphen-bulleted list of [PEP config files](https://pepkit.github.io/docs/project_config/), like this:
+`Caravel` just needs a list of your [PEP-formatted](http://pepkit.github.io) projects, which you specify with a [YAML file](http://yaml.org) with a hyphen-bulleted list of [PEP config files](https://pep.databio.org/spec/specification/#project-config-file-specification), like this:
 
 ```yaml
 projects:

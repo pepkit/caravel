@@ -1,11 +1,11 @@
-[logo]: img/logo_caravel.svg
+# Caravel
 
-# ![logo][logo] Caravel
+<img src="img/logo_caravel.svg" alt="Caravel" height="70">
 
 
 [![PEP compatible](http://pepkit.github.io/img/PEP-compatible-green.svg)](http://pepkit.github.io)
 
-`Caravel` provides a web interface to interact with your [PEP-formatted projects](http://pepkit.github.io). `Caravel` lets you submit jobs, monitor jobs, summarize results, and browse project summary web pages. It can connect to any cluster resource manager or container system. Think of `caravel` as a local web GUI for [looper](https://looper.databio.org) built with [flask](http://flask.pocoo.org/).
+`Caravel` provides a web interface to interact with your [PEP-formatted projects](http://pepkit.github.io). `Caravel` lets you submit jobs, monitor jobs, summarize results, and browse project summary web pages. It can connect to any cluster resource manager or container system. Think of `caravel` as a local web GUI for [looper](https://pep.databio.org/looper/) built with [flask](http://flask.pocoo.org/).
 
 ## Installing
 
