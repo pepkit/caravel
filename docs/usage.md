@@ -24,6 +24,4 @@ optional arguments:
                         Unsecured. (default: False)
   --demo                Run caravel with demo data. (default: False)
 
-See docs at: http://code.databio.org/caravel/
-
 ```

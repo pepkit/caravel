@@ -1,23 +1,35 @@
 # <img src="caravel/static/caravel.svg" alt="caravel logo" height="70" align="left"/> caravel
 
-[![PEP compatible](http://pepkit.github.io/img/PEP-compatible-green.svg)](http://pepkit.github.io)
+**Archived (January 2027).** This project is no longer maintained, and it no longer installs with current versions of Python and its dependencies. To run pipelines on PEP projects, use [looper](https://github.com/pepkit/looper) from the command line.
 
-`caravel` is a local web GUI for [looper](https://looper.readthedocs.io/). Caravel gives you a slick web interface to interact with your projects formatted as [PEPs](http://pepkit.github.io). You can use it to submit jobs to any cluster resource manager, monitor jobs, summarize results, and browse project summary web pages. `caravel` basically builds on top of `looper`, but uses the lightweight `flask` microframework to give you a web interface, making it even easier to manage your jobs for those who like pointy-clicky.
+`caravel` was a local web page for [looper](https://pep.databio.org/looper/), built with `flask`. It let you submit jobs for your [PEP](https://pep.databio.org/) projects to any cluster resource manager, monitor them, and browse summaries of the results.
 
-Documentation is hosted at [caravel.databio.org](http://caravel.databio.org) (source in the [/docs](/docs) folder).
+## How it worked
 
-## docker
+List your projects in a YAML file:
 
-[![Build Status](https://travis-ci.org/pepkit/caravel.svg?branch=master)](https://travis-ci.org/pepkit/caravel)
-
-A docker image for running caravel is available through the dockerfile in this repository. To build the image:
-
-```
-docker build -t caravel_demo .
+```yaml
+projects:
+  - path/to/project1_config.yaml
+  - path/to/project2_config.yaml
 ```
 
-Run the container with `caravel --demo`:
+Then start the server and open the link it prints:
 
 ```
-docker run -p 5000:5000 caravel_demo caravel --demo
+caravel -c caravel.yaml
 ```
+
+`caravel --demo` started it with an example project.
+
+## Docs
+
+- [Command-line usage](docs/usage.md)
+- [How to configure caravel](docs/configure-caravel.md)
+- [How to run on a remote server](docs/remote-server.md)
+- [Changing computing options](docs/computing.md)
+- [Access token and debug mode](docs/advanced.md)
+- [FAQ](docs/faq.md)
+- [Changelog](CHANGELOG.md)
+
+The unfinished `dev` branch was a start on supporting newer versions of looper.

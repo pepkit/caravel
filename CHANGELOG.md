@@ -2,6 +2,10 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) and [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) format.
 
+## Archived -- 2027-01-01
+
+This project is no longer maintained. Version 0.13.2 is the last release.
+
 ## [0.13.2] -- 2019-12-13
 
 ### Changed: 

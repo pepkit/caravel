@@ -19,3 +19,5 @@ Keep in mind that this is a less secure way of authentication as the token is ex
 caravel -c example_caravel.yaml -d
 ```
 This will trigger the unsecured mode (no URL token required); point the browser to: http://127.0.0.1:5000 (by default)
+
+Debug mode also turns on debug messages from `looper` and `caravel`.

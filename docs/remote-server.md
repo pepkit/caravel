@@ -17,5 +17,4 @@ alternatively, to use another port, run like:
 
 ```bash
 ssh -L 5001:localhost:5001 user@server "caravel -c caravel/caravel_demo.yaml -p 5001"
-
 ```
